@@ -1,0 +1,23 @@
+:root {
+  /* Change these RGB channels (0-255) to recolor the site and logo study.
+     Choose a base color with sufficient contrast on light backgrounds. */
+  --accent-rgb: 93, 63, 211;
+  --accent-base: rgb(var(--accent-rgb));
+
+  color-scheme: light dark;
+  --page: light-dark(#f5f3ed, color-mix(in srgb, var(--accent-base) 8%, #111));
+  --surface: light-dark(#fffefa, color-mix(in srgb, var(--accent-base) 12%, #171717));
+  --soft: light-dark(#ebe8df, color-mix(in srgb, var(--accent-base) 18%, #1d1d1d));
+  --ink: light-dark(#22231f, color-mix(in srgb, var(--accent-base) 8%, #fff));
+  --muted: light-dark(#65655d, color-mix(in srgb, var(--accent-base) 14%, #bbb));
+  --line: light-dark(#dfddd3, color-mix(in srgb, var(--accent-base) 20%, #373737));
+  --accent: light-dark(var(--accent-base), color-mix(in srgb, var(--accent-base) 40%, #fff));
+  --accent-soft: color-mix(in srgb, var(--accent-base) 10%, var(--surface));
+  --primary: var(--accent);
+  --primary-ink: light-dark(#fff, color-mix(in srgb, var(--accent-base) 24%, #111));
+  --accent-shadow: color-mix(in srgb, var(--accent-base) 21%, transparent);
+  --portrait-shadow: color-mix(in srgb, var(--accent-base) 9%, transparent);
+}
+
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OVV. logo studies</title>
+  <link rel="stylesheet" href="theme.css">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: var(--page);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.5 system-ui, sans-serif; }
+    main { width: min(1120px, calc(100% - 32px)); margin: 0 auto; padding: clamp(30px, 7vw, 92px) 0 36px; }
+    .eyebrow, figcaption, .index {
+      color: var(--muted);
+      font: 600 .68rem/1.4 ui-monospace, Consolas, monospace;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .eyebrow, .index { color: var(--accent); }
+    h1 { margin: 8px 0 12px; font-size: clamp(2.4rem, 6vw, 4.5rem); line-height: 1.02; letter-spacing: -.065em; }
+    header > p:last-child { margin: 0; color: var(--muted); }
+    .studies { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 14px; margin-top: 32px; }
+    article { display: grid; grid-template-rows: auto auto 1fr auto; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+    article > header { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 18px 20px 14px; }
+    h2 { margin: 0; font-size: 1.22rem; letter-spacing: -.025em; }
+    .index { margin-inline-end: 8px; }
+    .pick { padding: 3px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: .73rem; font-weight: 650; }
+    .art {
+      display: grid;
+      place-items: center;
+      height: 160px;
+      margin: 0;
+      border-block: 1px solid var(--line);
+      background: var(--paper);
+    }
+    svg.mark { display: block; width: min(70%, 220px); height: 105px; fill: currentColor; }
+    svg.mark use { --mark-accent: var(--accent); }
+    .description { min-height: 5.7em; margin: 0; padding: 16px 20px 20px; color: var(--muted); font-size: .9rem; }
+    .sizes { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
+    .sizes figure { display: grid; justify-items: center; gap: 9px; margin: 0; padding: 14px 5px 12px; background: var(--paper); }
+    .sizes figure.dark { color-scheme: dark; background: var(--page); color: var(--ink); }
+    .sizes svg.mark { width: 82px; height: 36px; }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="precision" viewBox="0 0 148 52">
+      <path fill-rule="evenodd" d="M15 5h20c8 0 14 6 14 14v14c0 8-6 14-14 14H15C7 47 1 41 1 33V19C1 11 7 5 15 5Zm1 8c-4 0-7 3-7 7v12c0 4 3 7 7 7h18c4 0 7-3 7-7V20c0-4-3-7-7-7Z"/>
+      <path d="M54 5h9l12 29L87 5h9L78 47h-6ZM101 5h9l12 29 12-29h9l-18 42h-6Z"/>
+      <rect x="140" y="39" width="8" height="8" rx="1.5" fill="var(--mark-accent)"/>
+    </symbol>
+    <symbol id="signal" viewBox="0 0 150 56">
+      <circle cx="25" cy="27.5" r="20" fill="none" stroke="currentColor" stroke-width="8"/>
+      <path d="M52 5h11.5l13 30L91.5 5h6L77 50h-4Zm49 0h11.5l13 30L140.5 5h6L126 50h-4Z"/>
+      <circle cx="144" cy="45.5" r="4.5" fill="var(--mark-accent)"/>
+    </symbol>
+    <symbol id="stack" viewBox="0 0 90 61">
+      <circle cx="26.5" cy="30.5" r="20.5" fill="none" stroke="currentColor" stroke-width="8"/>
+      <path d="M55 6h7l8.5 14L79 6h7L70.5 31Zm0 26h7l8.5 14L79 32h7L70.5 57Z"/>
+      <circle cx="84" cy="52.5" r="4.5" fill="var(--mark-accent)"/>
+    </symbol>
+  </svg>
+  <main>
+    <header>
+      <p class="eyebrow">Monogram studies</p>
+      <h1>Three directions for OVV.</h1>
+      <p>Unboxed initials, shown enlarged and in the current header footprint.</p>
+    </header>
+    <div class="studies">
+      <article>
+        <header><h2><span class="index">01</span>Precision</h2><span class="pick">Recommended</span></header>
+        <div class="art"><svg class="mark" aria-hidden="true"><use href="#precision"/></svg></div>
+        <p class="description">A soft-square O and two clearly spaced Vs. The square accent-colored period echoes the O's corners.</p>
+        <div class="sizes">
+          <figure><svg class="mark" aria-hidden="true"><use href="#precision"/></svg><figcaption>Light header</figcaption></figure>
+          <figure class="dark"><svg class="mark" aria-hidden="true"><use href="#precision"/></svg><figcaption>Dark header</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <header><h2><span class="index">02</span>Signal</h2></header>
+        <div class="art"><svg class="mark" aria-hidden="true"><use href="#signal"/></svg></div>
+        <p class="description">A circular O echoes the portrait frame; sharply cut Vs and an iris dot give the mark an expressive silhouette.</p>
+        <div class="sizes">
+          <figure><svg class="mark" aria-hidden="true"><use href="#signal"/></svg><figcaption>Light header</figcaption></figure>
+          <figure class="dark"><svg class="mark" aria-hidden="true"><use href="#signal"/></svg><figcaption>Dark header</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <header><h2><span class="index">03</span>Stack</h2></header>
+        <div class="art"><svg class="mark" aria-hidden="true"><use href="#stack"/></svg></div>
+        <p class="description">The two Vs sit above one another beside the O. The mark is more compact, but less immediately readable.</p>
+        <div class="sizes">
+          <figure><svg class="mark" aria-hidden="true"><use href="#stack"/></svg><figcaption>Light header</figcaption></figure>
+          <figure class="dark"><svg class="mark" aria-hidden="true"><use href="#stack"/></svg><figcaption>Dark header</figcaption></figure>
+        </div>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
